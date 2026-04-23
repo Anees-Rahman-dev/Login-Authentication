@@ -1,0 +1,71 @@
+{
+  "Users": [
+    {
+      "id": "VBX56zk8Rc0",
+      "name": "luffy",
+      "email": "luffy@gmail.com",
+      "password": "MTIz",
+      "createdAt": "2026-04-13T13:02:08.340Z"
+    },
+    {
+      "id": "fjcuJPq5ii0",
+      "name": "anees",
+      "email": "anuamees@gmail.com",
+      "password": "MTIzNA==",
+      "createdAt": "2026-04-13T13:08:49.301Z"
+    },
+    {
+      "id": "VHkQj3l746E",
+      "name": "messi",
+      "email": "messi@gmail.com",
+      "password": "bWVzc2k=",
+      "createdAt": "2026-04-13T13:15:10.517Z"
+    },
+    {
+      "id": "CG_MtIsabX0",
+      "name": "fasal",
+      "email": "fasal@gmail.com",
+      "password": "YWFhYQ==",
+      "createdAt": "2026-04-16T04:20:22.753Z"
+    },
+    {
+      "id": "JZn7QIr6ZNY",
+      "name": "luffy2",
+      "email": "luffy2@gmail.com",
+      "password": "MTIzNA==",
+      "createdAt": "2026-04-16T04:26:59.024Z"
+    },
+    {
+      "username": "leon@gmail.com",
+      "email": "luffy@gmail.com",
+      "password": "MTIzNDU=",
+      "avatar": "https://i.pravatar.cc/150?u=luffy@gmail.com",
+      "createdAt": "2026-04-21T09:21:07.534Z",
+      "id": "D4SMXoqKfB4"
+    },
+    {
+      "username": "kennedy",
+      "email": "kenndy@gmail.com",
+      "password": "MTIzNDU=",
+      "avatar": "https://i.pravatar.cc/150?u=kenndy@gmail.com",
+      "createdAt": "2026-04-21T09:21:59.492Z",
+      "id": "gNMakhU2Lkw"
+    },
+    {
+      "username": "morgan",
+      "email": "morgan@gmail.com",
+      "password": "MTIzNA==",
+      "avatar": "https://i.pravatar.cc/150?u=morgan@gmail.com",
+      "createdAt": "2026-04-21T09:23:55.922Z",
+      "id": "qQBr7JKL9tM"
+    },
+    {
+      "username": "sui",
+      "email": "sui@gmail.com",
+      "password": "MTIzNA==",
+      "avatar": "https://i.pravatar.cc/150?u=sui@gmail.com",
+      "id": "Aw6j1anQsmg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
